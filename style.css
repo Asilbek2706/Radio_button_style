@@ -1,0 +1,51 @@
+/* container for radio button */
+.form-control{
+    display: block;
+    position: relative;
+    padding-left: 36px;
+    margin-bottom: 10px;
+    cursor: pointer;
+    font-size: 24px;
+}
+
+/* browser radio button lock */
+.form-control input{
+    position: absolute;
+    opacity: 0;
+    cursor: pointer;
+}
+
+/* Styling a custom radio button */
+.custom-radio{
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 24px;
+    width: 24px;
+    background-color: #ddd;
+    border-radius: 50%;
+}
+
+.form-control:hover input ~ .custom-radio{
+    background-color: #ccc;
+}
+
+.form-control input:checked ~ .custom-radio{
+    background-color: #2d846e;
+}
+
+.custom-radio:after{
+    top: 8px;
+    left: 8px;
+    height: 8px;
+    width: 8px;
+    border-radius: 50%;
+    background: white;
+    content: "";
+    position: absolute;
+    display: none;
+}
+
+.form-control input:checked ~ .custom-radio:after{
+    display: block;
+}
